@@ -1,0 +1,7 @@
+node_modules/
+.env
+token.json
+test_storage/
+*.log
+index.old.js
+test-telegram.js
